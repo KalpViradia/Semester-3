@@ -7,7 +7,7 @@ The repository is divided into the following subject-specific branches:
 
 - `Web-Technology`
 - `Data-Structure`
-- `Database-Management-System-l`
+- `Database-Management-System-I`
 - `Office-Automation-Tools`
 
 To switch to any subject branch:
